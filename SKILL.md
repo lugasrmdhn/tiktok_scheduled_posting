@@ -96,6 +96,14 @@
 
 - Log the session state you found at each slot, including which chat and browser held it, so the next slot starts from that record and does not repeat a login attempt in the wrong place.
 
+## House adaptation — how lugas works
+
+- **Video-first (lugas, 13 Dec 2026):** when a suitable REAL video exists for the post's content, post a video; if not, fall back to the photo format. All format elements stay exactly as the photo posts (centre logo watermark, white line, text zone, caption style, music, hashtags) — only the medium changes; there is no instruction to burn or render elements into the video file.
+- **Exactly 2 of the 7 daily posts are Indonesia-related** — plan the slot topics so the quota is met every day.
+- **Never post Belajar Blockchain to TikTok:** lugas deleted its cross-posts himself on 14 Dec 2026; the series is YouTube-only. TikTok carries news posts as usual.
+- The canonical format lives in `~/workspace/blocktruth/FORMAT.md` and wins over this skill on any conflict.
+- Report briefly in casual Indonesian, from the verified published post only.
+
 ## Available connectors
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
