@@ -1,0 +1,21 @@
+name: tiktok_scheduled_posting
+title: TikTok Live Posting
+description: Post live TikTok photo posts for @blocktruth seven times a day from the live browser session in Environment 2 in the chat where it was logged in, and do not run @paloetive TikTok, which the user handed to another agent.
+category: Media
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/workspace/custom-skills/tiktok_scheduled_posting/SKILL.md
+  - ~/workspace/custom-skills/tiktok_scheduled_posting/skill.yaml
+  - message:6bd47c53
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 day window no @blocktruth TikTok post is published through the Schedule feature, every slot post is published live at the slot time and verified on the published post, and no catch-up duplicates a slot already live on the account grid.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-08 the 20:30 BlockTruth TikTok post was published through the TikTok Schedule feature, which lugas then banned in any form, even when the scheduled time equals the slot time. The managed skill still calls itself scheduled posting and says publish at the slot time without naming or banning the Schedule feature, so a worker following the skill can still commit the violation. The 7 Dec catch-up grid gate is preserved in the same update, and the 120 terminal tool failures in chunk 3 are diffuse with no single missing instruction, so no proposal is made for them.
+  review_after: 2026-12-23T06:35:07.084586+00:00
+  reviewed_at: 2026-12-09T06:35:07.084586+00:00
+  run_id: sirun_3f00f8c00c224fc3b26e9df3d1a37fa7
